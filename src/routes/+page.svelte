@@ -37,8 +37,6 @@
 				const party = (await import('party-js')).default;
 				party.confetti(operationDiv, { count: 50, spread: 10 });
 			}
-		} else {
-			// Wrong answer
 		}
 		answer = '';
 	}
